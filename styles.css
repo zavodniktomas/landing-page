@@ -22,7 +22,7 @@ header {
     padding: 0 150px;
     display: flex;
     justify-content: space-between;
-    align-items: center;    
+    align-items: center;
 }
 
 .logo {
@@ -33,7 +33,7 @@ header {
 
 nav {
     display: flex;
-    gap: 30px;     
+    gap: 30px;
 }
 
 nav a {
@@ -44,8 +44,9 @@ nav a {
 
 /* Hero Section */
 .hero {
-background-color: #1F2937;
-padding: 100px 0}
+    background-color: #1F2937;
+    padding: 100px 0
+}
 
 .hero-container {
     max-width: 1200px;
@@ -60,7 +61,7 @@ padding: 100px 0}
     flex: 1;
 }
 
-.hero-title{
+.hero-title {
     font-size: 48px;
     color: #F9FAF8;
     font-weight: 900;
@@ -87,7 +88,7 @@ padding: 100px 0}
     display: inline-block;
 }
 
-.btn:hover{
+.btn:hover {
     background-color: #2563EB;
 }
 
@@ -167,4 +168,72 @@ padding: 100px 0}
     font-size: 24px;
     color: #1F2937;
     font-weight: 900;
+}
+
+/* Call to Action */
+.cta {
+    padding: 40px 150px;
+}
+
+.cta-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #3882F6;
+    padding: 50px 80px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-content h3 {
+    color: #F9FAF8;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.cta-content p {
+    color: #E5E7EB;
+    font-size: 16px;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid #F9FAF8;
+    color: #F9FAF8;
+    padding: 8px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.btn-outline:hover {
+    background-color: #F9FAF8;
+    color: #3882F6;
+}
+
+/* Footer */
+footer {
+    background-color: #1F2937;
+    padding: 40px;
+    text-align: center;
+    color: #E5E7EB;
+}
+
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+    }
+
+    .info-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cta-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
 }
